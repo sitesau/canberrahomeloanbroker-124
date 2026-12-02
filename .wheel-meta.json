@@ -1,0 +1,29 @@
+{
+  "wheel_id": 1054,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-124",
+  "project": "canberra-mortgage-broker-common-mistakes-a21b9fb7e34c99caffa606",
+  "parent_t1_ref": "canberrahomeloanbroker-162",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "canberra mortgage broker common mistakes",
+  "intended_url": "https://sitesau.github.io/canberrahomeloanbroker-124/",
+  "tier": "T2",
+  "writeback_nonce": "03302ccee22a629f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/canberra-mortgage-broker-timeline-e622a43bf2f1ccefed38f9635b4b9/",
+      "anchor": "this canberra mortgage broker timeline resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    },
+    {
+      "target_url": "https://sites-e470-2.web.app/canberra-mortgage-broker-suburb-guide-b6766a9be70a6e278190416fe/",
+      "anchor": "the related guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
